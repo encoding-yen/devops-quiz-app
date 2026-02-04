@@ -64,6 +64,71 @@
         ],
         "answerIndex": 1,
         "explanation": "Blue-green deployment allows traffic to switch between two identical environments, minimizing downtime and risk."
+      },
+      {
+        "id": "Q6",
+        "topic": "Systems Integration",
+        "question": "What is the main benefit of using loose coupling between integrated systems?",
+        "options": [
+          "Faster hardware performance",
+          "Reduced impact when one system changes",
+          "Elimination of network communication",
+          "Removal of all dependencies"
+        ],
+        "answerIndex": 1,
+        "explanation": "Loose coupling allows systems to change independently with minimal impact on others."
+      },
+      {
+        "id": "Q7",
+        "topic": "Deployment Environments",
+        "question": "Which environment is typically used for final testing before production deployment?",
+        "options": [
+          "Development",
+          "Testing",
+          "Staging",
+          "Backup"
+        ],
+        "answerIndex": 2,
+        "explanation": "The staging environment closely mirrors production and is used for final validation."
+      },
+      {
+        "id": "Q8",
+        "topic": "Systems Deployment",
+        "question": "What is Infrastructure as Code (IaC) primarily used for?",
+        "options": [
+          "Writing application business logic",
+          "Managing infrastructure using manual scripts",
+          "Provisioning infrastructure through code",
+          "Monitoring system performance"
+        ],
+        "answerIndex": 2,
+        "explanation": "IaC allows infrastructure to be defined, deployed, and managed using code."
+      },
+      {
+        "id": "Q9",
+        "topic": "System Integration",
+        "question": "Which integration approach allows systems to communicate through events?",
+        "options": [
+          "Point-to-point integration",
+          "Batch processing",
+          "Event-driven architecture",
+          "Monolithic integration"
+        ],
+        "answerIndex": 2,
+        "explanation": "Event-driven architecture enables systems to react to events asynchronously."
+      },
+      {
+        "id": "Q10",
+        "topic": "Deployment Monitoring",
+        "question": "Why is monitoring important after deploying a system?",
+        "options": [
+          "To prevent further deployments",
+          "To detect issues and ensure system stability",
+          "To reduce code size",
+          "To replace testing activities"
+        ],
+        "answerIndex": 1,
+        "explanation": "Post-deployment monitoring helps identify issues early and maintain system reliability."
       }
     ]
   }
