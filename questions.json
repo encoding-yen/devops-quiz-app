@@ -1,0 +1,265 @@
+{
+    "questions": [
+      {
+        "id": "Q1",
+        "topic": "Systems Deployment",
+        "question": "What is the main purpose of automated deployment pipelines?",
+        "options": [
+          "To eliminate the need for monitoring",
+          "To deploy code changes consistently and reliably",
+          "To replace version control systems",
+          "To prevent developers from deploying code"
+        ],
+        "answerIndex": 1,
+        "explanation": "Automated deployment pipelines ensure repeatable, reliable, and faster deployments with fewer human errors."
+      },
+      {
+        "id": "Q2",
+        "topic": "System Integration",
+        "question": "Which component is commonly used to enable communication between different systems?",
+        "options": [
+          "Load balancer",
+          "API",
+          "Firewall",
+          "Compiler"
+        ],
+        "answerIndex": 1,
+        "explanation": "APIs allow different systems or services to communicate and exchange data."
+      },
+      {
+        "id": "Q3",
+        "topic": "Continuous Deployment",
+        "question": "What distinguishes Continuous Deployment from Continuous Delivery?",
+        "options": [
+          "Continuous Deployment requires manual approval",
+          "Continuous Deployment automatically releases every successful build",
+          "Continuous Delivery skips testing phases",
+          "Continuous Deployment does not use CI"
+        ],
+        "answerIndex": 1,
+        "explanation": "In Continuous Deployment, every change that passes automated tests is released to production automatically."
+      },
+      {
+        "id": "Q4",
+        "topic": "System Integration",
+        "question": "What is the primary role of middleware in system integration?",
+        "options": [
+          "Store user data",
+          "Translate and route data between systems",
+          "Compile application code",
+          "Manage source code versions"
+        ],
+        "answerIndex": 1,
+        "explanation": "Middleware acts as a bridge that enables different systems to communicate effectively."
+      },
+      {
+        "id": "Q5",
+        "topic": "Deployment Strategies",
+        "question": "Which deployment strategy reduces downtime by running two production environments?",
+        "options": [
+          "Rolling deployment",
+          "Blue-green deployment",
+          "Canary release",
+          "Big bang deployment"
+        ],
+        "answerIndex": 1,
+        "explanation": "Blue-green deployment allows traffic to switch between two identical environments, minimizing downtime and risk."
+      },
+      {
+        "id": "Q6",
+        "topic": "Systems Integration",
+        "question": "What is the main benefit of using loose coupling between integrated systems?",
+        "options": [
+          "Faster hardware performance",
+          "Reduced impact when one system changes",
+          "Elimination of network communication",
+          "Removal of all dependencies"
+        ],
+        "answerIndex": 1,
+        "explanation": "Loose coupling allows systems to change independently with minimal impact on others."
+      },
+      {
+        "id": "Q7",
+        "topic": "Deployment Environments",
+        "question": "Which environment is typically used for final testing before production deployment?",
+        "options": [
+          "Development",
+          "Testing",
+          "Staging",
+          "Backup"
+        ],
+        "answerIndex": 2,
+        "explanation": "The staging environment closely mirrors production and is used for final validation."
+      },
+      {
+        "id": "Q8",
+        "topic": "Systems Deployment",
+        "question": "What is Infrastructure as Code (IaC) primarily used for?",
+        "options": [
+          "Writing application business logic",
+          "Managing infrastructure using manual scripts",
+          "Provisioning infrastructure through code",
+          "Monitoring system performance"
+        ],
+        "answerIndex": 2,
+        "explanation": "IaC allows infrastructure to be defined, deployed, and managed using code."
+      },
+      {
+        "id": "Q9",
+        "topic": "System Integration",
+        "question": "Which integration approach allows systems to communicate through events?",
+        "options": [
+          "Point-to-point integration",
+          "Batch processing",
+          "Event-driven architecture",
+          "Monolithic integration"
+        ],
+        "answerIndex": 2,
+        "explanation": "Event-driven architecture enables systems to react to events asynchronously."
+      },
+      {
+        "id": "Q10",
+        "topic": "Deployment Monitoring",
+        "question": "Why is monitoring important after deploying a system?",
+        "options": [
+          "To prevent further deployments",
+          "To detect issues and ensure system stability",
+          "To reduce code size",
+          "To replace testing activities"
+        ],
+        "answerIndex": 1,
+        "explanation": "Post-deployment monitoring helps identify issues early and maintain system reliability."
+      }, 
+      {
+        "id": "Q11",
+        "topic": "DevOps",
+        "question": "What is the main goal of DevOps practices?",
+        "options": [
+          "Increase separation between development and operations",
+          "Improve collaboration and speed of software delivery",
+          "Replace system administrators",
+          "Eliminate documentation"
+        ],
+        "answerIndex": 1,
+        "explanation": "DevOps focuses on improving collaboration between development and operations to deliver software faster and more reliably."
+      },
+      {
+        "id": "Q12",
+        "topic": "DevOps",
+        "question": "Which tool category is commonly used for configuration management?",
+        "options": [
+          "Docker",
+          "Jenkins",
+          "Ansible",
+          "GitHub"
+        ],
+        "answerIndex": 2,
+        "explanation": "Configuration management tools like Ansible automate system setup and configuration."
+      },
+      {
+        "id": "Q13",
+        "topic": "Systems Integration",
+        "question": "What problem does data format transformation solve in system integration?",
+        "options": [
+          "Network latency issues",
+          "Incompatible data structures between systems",
+          "Hardware failures",
+          "Security vulnerabilities"
+        ],
+        "answerIndex": 1,
+        "explanation": "Different systems may use different data formats, requiring transformation for compatibility."
+      },
+      {
+        "id": "Q14",
+        "topic": "DevOps",
+        "question": "Which metric is commonly used to measure DevOps performance?",
+        "options": [
+          "Lines of code written",
+          "Deployment frequency",
+          "Number of meetings",
+          "Disk storage size"
+        ],
+        "answerIndex": 1,
+        "explanation": "Deployment frequency reflects how often an organization can successfully release software."
+      },
+      {
+        "id": "Q15",
+        "topic": "Systems Deployment",
+        "question": "What is the primary risk of a 'big bang' deployment strategy?",
+        "options": [
+          "High infrastructure cost",
+          "Increased system coupling",
+          "High risk of widespread failure",
+          "Slower development speed"
+        ],
+        "answerIndex": 2,
+        "explanation": "Big bang deployments release everything at once, increasing the risk if issues occur."
+      },
+      {
+        "id": "Q16",
+        "topic": "DevOps",
+        "question": "What role does containerization play in DevOps?",
+        "options": [
+          "It replaces cloud computing",
+          "It standardizes application environments",
+          "It eliminates the need for testing",
+          "It increases hardware dependency"
+        ],
+        "answerIndex": 1,
+        "explanation": "Containers ensure applications run consistently across different environments."
+      },
+      {
+        "id": "Q17",
+        "topic": "System Integration",
+        "question": "Which approach reduces dependency by allowing systems to communicate asynchronously?",
+        "options": [
+          "Synchronous API calls",
+          "Event-driven integration",
+          "Direct database access",
+          "Manual file transfer"
+        ],
+        "answerIndex": 1,
+        "explanation": "Event-driven integration allows systems to react independently to events."
+      },
+      {
+        "id": "Q18",
+        "topic": "DevOps",
+        "question": "Why are automated tests critical in a CI/CD pipeline?",
+        "options": [
+          "They reduce server costs",
+          "They ensure code quality before deployment",
+          "They replace monitoring tools",
+          "They remove the need for developers"
+        ],
+        "answerIndex": 1,
+        "explanation": "Automated tests catch issues early, preventing faulty code from reaching production."
+      },
+      {
+        "id": "Q19",
+        "topic": "Deployment Security",
+        "question": "What is the main purpose of using secrets management tools?",
+        "options": [
+          "To store application logs",
+          "To manage sensitive credentials securely",
+          "To increase build speed",
+          "To automate deployments"
+        ],
+        "answerIndex": 1,
+        "explanation": "Secrets management tools protect sensitive information like passwords and API keys."
+      },
+      {
+        "id": "Q20",
+        "topic": "DevOps",
+        "question": "What does 'shift left' mean in DevOps?",
+        "options": [
+          "Moving deployments to earlier environments",
+          "Addressing testing and security earlier in development",
+          "Reducing operational responsibilities",
+          "Delaying releases"
+        ],
+        "answerIndex": 1,
+        "explanation": "Shifting left means detecting issues earlier by integrating testing and security sooner."
+      }
+    ]
+  }
+  
