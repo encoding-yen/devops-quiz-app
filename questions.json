@@ -1,0 +1,70 @@
+{
+    "questions": [
+      {
+        "id": "Q1",
+        "topic": "Systems Deployment",
+        "question": "What is the main purpose of automated deployment pipelines?",
+        "options": [
+          "To eliminate the need for monitoring",
+          "To deploy code changes consistently and reliably",
+          "To replace version control systems",
+          "To prevent developers from deploying code"
+        ],
+        "answerIndex": 1,
+        "explanation": "Automated deployment pipelines ensure repeatable, reliable, and faster deployments with fewer human errors."
+      },
+      {
+        "id": "Q2",
+        "topic": "System Integration",
+        "question": "Which component is commonly used to enable communication between different systems?",
+        "options": [
+          "Load balancer",
+          "API",
+          "Firewall",
+          "Compiler"
+        ],
+        "answerIndex": 1,
+        "explanation": "APIs allow different systems or services to communicate and exchange data."
+      },
+      {
+        "id": "Q3",
+        "topic": "Continuous Deployment",
+        "question": "What distinguishes Continuous Deployment from Continuous Delivery?",
+        "options": [
+          "Continuous Deployment requires manual approval",
+          "Continuous Deployment automatically releases every successful build",
+          "Continuous Delivery skips testing phases",
+          "Continuous Deployment does not use CI"
+        ],
+        "answerIndex": 1,
+        "explanation": "In Continuous Deployment, every change that passes automated tests is released to production automatically."
+      },
+      {
+        "id": "Q4",
+        "topic": "System Integration",
+        "question": "What is the primary role of middleware in system integration?",
+        "options": [
+          "Store user data",
+          "Translate and route data between systems",
+          "Compile application code",
+          "Manage source code versions"
+        ],
+        "answerIndex": 1,
+        "explanation": "Middleware acts as a bridge that enables different systems to communicate effectively."
+      },
+      {
+        "id": "Q5",
+        "topic": "Deployment Strategies",
+        "question": "Which deployment strategy reduces downtime by running two production environments?",
+        "options": [
+          "Rolling deployment",
+          "Blue-green deployment",
+          "Canary release",
+          "Big bang deployment"
+        ],
+        "answerIndex": 1,
+        "explanation": "Blue-green deployment allows traffic to switch between two identical environments, minimizing downtime and risk."
+      }
+    ]
+  }
+  
