@@ -6,7 +6,8 @@ let userAnswers = {};
 async function loadQuestions() {
     try {
         const response = await fetch('questions.json');
-        questionsData = await response.json();
+        const data = await response.json();
+        questionsData = data.questions; // Extract questions array from the wrapper object
         initializeQuiz();
     } catch (error) {
         console.error('Error loading questions:', error);
