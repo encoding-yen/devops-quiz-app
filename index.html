@@ -9,30 +9,55 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>📝 Quiz Time</h1>
-            <p>Test your knowledge with these questions</p>
+            <h1>📝 DevOps & Systems Integration Quiz</h1>
+            <p>Test your knowledge on deployment and system integration</p>
         </div>
 
         <div class="quiz-content">
-            <div class="progress-bar">
-                <div class="progress-fill" id="progressFill"></div>
+            <!-- Topic Selection Screen -->
+            <div id="topicSelection" class="topic-selection">
+                <h2>Select a Topic</h2>
+                <p class="topic-instruction">Choose a topic to start the quiz</p>
+                <div id="topicList" class="topic-grid">
+                    <!-- Topics will be dynamically loaded here -->
+                </div>
             </div>
 
-            <!-- Questions will be dynamically loaded here -->
-            <div id="questionContainer"></div>
+            <!-- Quiz Screen -->
+            <div id="quizScreen" class="quiz-screen" style="display: none;">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <!-- Single question will be displayed here -->
+                <div id="questionContainer"></div>
+
+                <!-- Feedback area after answering -->
+                <div id="feedbackArea" class="feedback-area" style="display: none;">
+                    <div class="feedback-content">
+                        <div class="feedback-icon" id="feedbackIcon"></div>
+                        <h3 id="feedbackTitle"></h3>
+                        <p id="feedbackExplanation"></p>
+                    </div>
+                    <button class="btn btn-continue" id="continueBtn" onclick="continueToNext()">Continue</button>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="navigation" id="navigation">
+                    <button class="btn btn-secondary" id="backToTopicsBtn" onclick="backToTopics()">Back to Topics</button>
+                    <button class="btn btn-submit" id="submitBtn" onclick="submitAnswer()">Submit Answer</button>
+                </div>
+            </div>
 
             <!-- Results Page -->
             <div class="results" id="results">
                 <h2>🎉 Quiz Completed!</h2>
                 <div class="score" id="scoreDisplay">-</div>
                 <p id="scoreMessage">Great job!</p>
-                <button class="btn-restart" onclick="restartQuiz()">Take Quiz Again</button>
-            </div>
-
-            <!-- Navigation Buttons -->
-            <div class="navigation" id="navigation">
-                <button class="btn btn-previous" id="prevBtn" onclick="previousQuestion()" disabled>Previous</button>
-                <button class="btn btn-next" id="nextBtn" onclick="nextQuestion()">Next</button>
+                <div class="result-actions">
+                    <button class="btn-restart" onclick="backToTopics()">Choose Another Topic</button>
+                    <button class="btn-restart btn-secondary-result" onclick="restartQuiz()">Retake This Quiz</button>
+                </div>
             </div>
         </div>
     </div>
