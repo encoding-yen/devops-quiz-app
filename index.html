@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Questions</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📝 Quiz Time</h1>
+            <p>Test your knowledge with these questions</p>
+        </div>
+
+        <div class="quiz-content">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <!-- Question 1: Multiple Choice -->
+            <div class="question-card active" data-question="1">
+                <div class="question-number">Question 1 of 5</div>
+                <div class="question-text">What is the capital of France?</div>
+                <div class="options">
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q1" id="q1a" value="London">
+                        <label for="q1a">London</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q1" id="q1b" value="Paris">
+                        <label for="q1b">Paris</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q1" id="q1c" value="Berlin">
+                        <label for="q1c">Berlin</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q1" id="q1d" value="Madrid">
+                        <label for="q1d">Madrid</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 2: Multiple Choice -->
+            <div class="question-card" data-question="2">
+                <div class="question-number">Question 2 of 5</div>
+                <div class="question-text">Which programming language is known as the "language of the web"?</div>
+                <div class="options">
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q2" id="q2a" value="Python">
+                        <label for="q2a">Python</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q2" id="q2b" value="JavaScript">
+                        <label for="q2b">JavaScript</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q2" id="q2c" value="Java">
+                        <label for="q2c">Java</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q2" id="q2d" value="C++">
+                        <label for="q2d">C++</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 3: Multiple Select -->
+            <div class="question-card" data-question="3">
+                <div class="question-number">Question 3 of 5</div>
+                <div class="question-text">Which of the following are primary colors? (Select all that apply)</div>
+                <div class="options">
+                    <div class="option" onclick="selectCheckbox(this)">
+                        <input type="checkbox" name="q3" id="q3a" value="Red">
+                        <label for="q3a">Red</label>
+                    </div>
+                    <div class="option" onclick="selectCheckbox(this)">
+                        <input type="checkbox" name="q3" id="q3b" value="Green">
+                        <label for="q3b">Green</label>
+                    </div>
+                    <div class="option" onclick="selectCheckbox(this)">
+                        <input type="checkbox" name="q3" id="q3c" value="Blue">
+                        <label for="q3c">Blue</label>
+                    </div>
+                    <div class="option" onclick="selectCheckbox(this)">
+                        <input type="checkbox" name="q3" id="q3d" value="Yellow">
+                        <label for="q3d">Yellow</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 4: Multiple Choice -->
+            <div class="question-card" data-question="4">
+                <div class="question-number">Question 4 of 5</div>
+                <div class="question-text">What is the largest planet in our solar system?</div>
+                <div class="options">
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q4" id="q4a" value="Earth">
+                        <label for="q4a">Earth</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q4" id="q4b" value="Jupiter">
+                        <label for="q4b">Jupiter</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q4" id="q4c" value="Saturn">
+                        <label for="q4c">Saturn</label>
+                    </div>
+                    <div class="option" onclick="selectOption(this)">
+                        <input type="radio" name="q4" id="q4d" value="Mars">
+                        <label for="q4d">Mars</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question 5: Text Answer -->
+            <div class="question-card" data-question="5">
+                <div class="question-number">Question 5 of 5</div>
+                <div class="question-text">In your own words, what is the importance of web accessibility?</div>
+                <textarea class="text-answer" id="q5" placeholder="Type your answer here..."></textarea>
+            </div>
+
+            <!-- Results Page -->
+            <div class="results" id="results">
+                <h2>🎉 Quiz Completed!</h2>
+                <div class="score" id="scoreDisplay">-</div>
+                <p id="scoreMessage">Great job!</p>
+                <button class="btn-restart" onclick="restartQuiz()">Take Quiz Again</button>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="navigation" id="navigation">
+                <button class="btn btn-previous" id="prevBtn" onclick="previousQuestion()" disabled>Previous</button>
+                <button class="btn btn-next" id="nextBtn" onclick="nextQuestion()">Next</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
